@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakib Mhamud Apu — Geospatial Researcher</title>
+<meta name="description" content="Portfolio of Sakib Mhamud Apu: geospatial researcher working on climate risk, flood and landslide susceptibility, urban heat and climate migration in Bangladesh using GIS, remote sensing and machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2342;--blue:#1E5AA8;--blue-d:#163F75;--bg:#FFFFFF;--alt:#F3F6FA;--ink:#1B2433;--muted:#556275;--line:#DCE3EC;
+--font:"Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 var(--font)}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid #7FB0EE;outline-offset:2px}
+h1,h2,h3{line-height:1.25;margin:0;color:var(--navy)}
+p{max-width:70ch;margin:0 0 1rem}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+
+header.nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 1px 3px rgba(10,35,66,.06)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.85rem;padding-bottom:.85rem}
+.brand{font-weight:700;font-size:1.1rem;color:var(--navy);text-decoration:none;white-space:nowrap}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;overflow-x:auto}
+.nav li a{font-size:.93rem;font-weight:500;color:var(--muted);text-decoration:none;white-space:nowrap;padding:.3rem 0;border-bottom:2px solid transparent}
+.nav li a:hover{color:var(--blue);border-bottom-color:var(--blue)}
+
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:3rem;align-items:center;padding-top:4.5rem;padding-bottom:4.5rem}
+.role{font-weight:600;font-size:1rem;color:#8FB8EE;margin:0 0 .8rem}
+.hero h1{color:#fff;font-size:clamp(2rem,4.6vw,3.1rem);font-weight:700;letter-spacing:-.015em}
+.hero .lead{font-size:1.1rem;color:#CBD9EC;margin:1.3rem 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;font-weight:600;font-size:.95rem;padding:.7rem 1.4rem;border-radius:.35rem;text-decoration:none;border:1.5px solid #fff;color:#fff}
+.btn.main{background:#fff;color:var(--navy)}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.photo{justify-self:center;width:min(16rem,70vw);aspect-ratio:1;border-radius:50%;background:#16355F;border:4px solid rgba(255,255,255,.25);overflow:hidden;display:grid;place-items:center;font-weight:700;font-size:3.5rem;color:#8FB8EE}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+.band{background:var(--alt);border-bottom:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1.5rem;padding:2rem 0 1.4rem;margin:0;list-style:none}
+.facts b{display:block;font-size:2rem;font-weight:700;color:var(--blue);line-height:1.2}
+.facts span{font-size:.9rem;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;padding:0 0 1.8rem;margin:0;list-style:none}
+.links a{display:inline-block;padding:.4rem 1rem;border:1px solid var(--line);background:#fff;border-radius:.35rem;font-size:.9rem;font-weight:500;text-decoration:none;color:var(--navy)}
+.links a:hover{border-color:var(--blue);color:var(--blue)}
+
+section{padding:4.2rem 0}
+section:nth-of-type(even){background:var(--alt)}
+section>.wrap>h2{font-size:clamp(1.5rem,3vw,1.9rem);margin-bottom:2.2rem;padding-bottom:.7rem;position:relative}
+section>.wrap>h2::after{content:"";position:absolute;left:0;bottom:0;width:3.2rem;height:3px;background:var(--blue)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+h3{font-size:1.05rem;font-weight:600}
+ul.plain{margin:.6rem 0 0;padding-left:1.15rem}
+ul.plain li{margin:.3rem 0}
+.skill{background:#fff;border:1px solid var(--line);border-radius:.5rem;padding:1.3rem 1.4rem}
+.skill h3{margin-bottom:.4rem;color:var(--blue-d)}
+.skill p{margin:0;color:var(--muted);font-size:.97rem}
+
+.tl{list-style:none;margin:0;padding:0}
+.tl>li{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;padding:1.6rem 0;border-top:1px solid var(--line)}
+.tl>li:first-child{border-top:0;padding-top:0}
+.when{font-weight:600;font-size:.9rem;color:var(--blue-d)}
+.org{margin:.15rem 0 .6rem;color:var(--muted)}
+
+.filters{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.filters button{font:500 .9rem var(--font);padding:.45rem 1.1rem;border-radius:.35rem;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:1.3rem 1.4rem;margin-bottom:1rem;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:.4rem}
+.pubs li[hidden]{display:none}
+.tag{display:inline-block;font-weight:600;font-size:.78rem;padding:.15rem .65rem;border-radius:2rem;margin-bottom:.5rem;background:#E3EEFB;color:var(--blue-d)}
+.tag.prep{background:#EEF1F5;color:var(--muted)}
+.pubs h3{margin-bottom:.35rem}
+.pubs p{margin:0;color:var(--muted);font-size:.95rem}
+
+.contact dl{display:grid;grid-template-columns:9rem 1fr;gap:.8rem 1rem;margin:0}
+.contact dt{font-weight:600;color:var(--navy)}
+.contact dd{margin:0}
+footer{background:var(--navy);padding:1.6rem 0;color:#B9C9E0;font-size:.9rem}
+
+@media (max-width:760px){
+  .hero .wrap,.cols{grid-template-columns:1fr}
+  .photo{order:-1;justify-self:start;width:9rem}
+  .tl>li{grid-template-columns:1fr;gap:.3rem}
+  .contact dl{grid-template-columns:1fr;gap:.2rem}
+  .contact dd{margin-bottom:.7rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* iOS-style motion */
+:root{--ios:cubic-bezier(.32,.72,0,1);--spring:cubic-bezier(.34,1.4,.64,1)}
+header.nav{background:rgba(255,255,255,.78);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
+.nav li a{transition:color .3s var(--ios),border-color .3s var(--ios)}
+.btn,.links a,.filters button{transition:transform .45s var(--spring),background-color .3s var(--ios),border-color .3s var(--ios),color .3s var(--ios)}
+.btn:hover,.links a:hover{transform:translateY(-2px)}
+.btn:active,.links a:active,.filters button:active{transform:scale(.95);transition-duration:.12s}
+.skill:hover,.pubs li:hover{box-shadow:0 10px 28px rgba(10,35,66,.10)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ios),transform .9s var(--ios),box-shadow .5s var(--ios)}
+.js .rv.in{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+@keyframes pop2{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.hero .wrap>div:first-child>*{animation:up .9s var(--ios) both}
+.hero .wrap>div:first-child>*:nth-child(2){animation-delay:.08s}
+.hero .wrap>div:first-child>*:nth-child(3){animation-delay:.16s}
+.hero .wrap>div:first-child>*:nth-child(4){animation-delay:.24s}
+.photo{animation:pop 1s var(--ios) .15s both}
+.pubs li.pop{animation:pop2 .6s var(--ios) both}
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+  .hero .wrap>div:first-child>*,.photo,.pubs li.pop{animation:none}
+  .btn,.links a,.filters button{transition:none}
+}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Sakib Mhamud Apu</a>
+    <nav aria-label="Sections"><ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#conferences">Conferences</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="role">Geospatial Researcher</p>
+      <h1>Modelling climate risk in Bangladesh’s cities and coasts.</h1>
+      <p class="lead">I use GIS, remote sensing and machine learning to assess floods, landslides, urban heat and climate-driven migration, and I pair the models with fieldwork in the communities they describe.</p>
+      <div class="btns">
+        <a class="btn main" href="#publications">View publications</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="photo"><img src="profile.jpg" alt="Portrait of Sakib Mhamud Apu" onerror="this.remove();this.parentNode.textContent='SA'"></div>
+  </div>
+</div>
+
+<div class="band"><div class="wrap">
+  <ul class="facts">
+    <li><b>15+</b><span>research and project proposals developed</span></li>
+    <li><b>1</b><span>manuscript under review</span></li>
+    <li><b>3</b><span>manuscripts in preparation</span></li>
+    <li><b>2</b><span>conference papers, CWC 2026</span></li>
+    <li><b>3.98</b><span>M.Sc. result out of 4.00</span></li>
+  </ul>
+  <ul class="links" id="social" aria-label="Profiles"></ul>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <h2>Spatial models, grounded in field evidence.</h2>
+  <div class="cols">
+    <div>
+      <p>I’m a geospatial researcher who assesses climate-induced risks in complex urban and coastal environments. My work combines GIS, remote sensing and Python-based spatial analytics with community-based research to build risk models for floods, landslides and other hazards, including urban thermal exposure.</p>
+      <p>I have worked as a Research Associate and GIS Analyst on nationally and internationally funded projects, with a focus on climate resilience, urban slum habitability and drone-based coastal risk mapping. I also teach GIS and remote sensing and run hands-on workshops for students and early-career researchers.</p>
+    </div>
+    <div>
+      <h3>Research interests</h3>
+      <ul class="plain">
+        <li>Climate risk and environmental vulnerability assessment</li>
+        <li>GIS-based machine learning and spatial modelling</li>
+        <li>Urban heat island, landslide and flood susceptibility mapping</li>
+        <li>Climate migration and displacement</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Tools and methods I work with.</h2>
+  <div class="cols">
+    <div class="skill"><h3>GIS and spatial analysis</h3><p>ArcGIS, ArcGIS Pro, Google Earth Engine, spatial analysis, hazard and environmental modelling, KoboToolbox questionnaire development</p></div>
+    <div class="skill"><h3>Data science and analytics</h3><p>Machine learning, Python programming, SPSS, NVivo</p></div>
+    <div class="skill"><h3>Field and qualitative research</h3><p>Questionnaire surveys, IDIs, KIIs, FGDs, community engagement and field coordination</p></div>
+    <div class="skill"><h3>Software</h3><p>MS Excel, Word, PowerPoint, Adobe Photoshop</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Where I’ve worked.</h2>
+  <ol class="tl">
+    <li>
+      <div class="when"></div>
+      <div>
+        <h3>GIS Specialist</h3>
+        <p class="org"><a href="https://ocreeds.com/" target="_blank" rel="noopener">O.CREEDS LTD. (OCL)</a></p>
+      </div>
+    </li>
+    <li>
+      <div class="when">July 2025 – September 2026</div>
+      <div>
+        <h3>Research Associate</h3>
+        <p class="org">Centre for Climate, Society and Environment (CCSE), Jagannath University</p>
+        <p>Projects: <em>Empowering Minds</em> (psychological resilience among cyclone- and salinity-affected coastal communities); Integration Challenges of Climate Migrants in Dhaka City; <em>Ageing in (Un)Habitability</em> (slums of Dhaka and Nairobi, with the University of Warsaw).</p>
+        <ul class="plain">
+          <li>Developed over 15 research and project proposals, including budgeting and donor-oriented documentation.</li>
+          <li>Led mixed-methods fieldwork using IDIs, KIIs, FGDs and structured questionnaires.</li>
+          <li>Analysed historical satellite imagery to contextualise socio-environmental vulnerability.</li>
+          <li>Translated, transcribed and quality-checked Bangla qualitative data into English, and ran thematic analysis of coping and adaptation strategies.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <div class="when">February – June 2025</div>
+      <div>
+        <h3>Research Associate</h3>
+        <p class="org">Department of Geography and Environment, Jagannath University</p>
+        <p>Project: Climate Stressor-Induced Risk of Exposed Coastal Communities Using Drone Imagery (PI: Prof. Dr. Mohammad Abdul Quader).</p>
+        <ul class="plain">
+          <li>Analysed satellite and UAV imagery to assess climate-induced coastal hazards.</li>
+          <li>Produced high-resolution maps of flood risk, land use/land cover and exposure zones with ArcGIS and Google Earth Engine.</li>
+          <li>Contributed geospatial outputs to publications and policy-oriented risk assessments.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <div class="when">June 2024 – January 2025</div>
+      <div>
+        <h3>GIS and Spatial Data Analyst</h3>
+        <p class="org">Institute of Water Modelling (IWM), Dhaka</p>
+        <ul class="plain">
+          <li>Digitised and georeferenced Mouza cadastral maps for national-scale GIS projects.</li>
+          <li>Ran spatial quality control, database management and validation.</li>
+          <li>Produced cartographic outputs and spatial analyses for hydrological and planning studies.</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <div class="when">December 2023 – February 2024</div>
+      <div>
+        <h3>GIS Expert (remote)</h3>
+        <p class="org">GMGI Solutions Ltd</p>
+        <ul class="plain">
+          <li>Digitised and zoned drone imagery for infrastructure and planning projects.</li>
+          <li>Georeferenced data and ran spatial analysis to support project decisions.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+</div></section>
+
+<section id="publications"><div class="wrap">
+  <h2>Manuscripts under review and in preparation.</h2>
+  <div class="filters" role="group" aria-label="Filter publications">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="review" aria-pressed="false">Under review</button>
+    <button type="button" data-f="prep" aria-pressed="false">In preparation</button>
+  </div>
+  <ul class="pubs">
+    <li data-s="review"><span class="tag">Under review</span>
+      <h3>From Data to Decisions: A Geospatial Ensemble Machine Learning Framework for Flood Risk Assessment in Downstream Deltaic System</h3>
+      <p>Quader, M. A., Apu, S. M., Mahmood, R., Jakariya, Md., Dey, H., &amp; Rezvi, R. B.</p></li>
+    <li data-s="prep"><span class="tag prep">In preparation</span>
+      <h3>Landslide Extent Mapping and Characteristic Assessment in the Chittagong Hilly Areas Using Machine Learning and Deep Learning Approaches</h3></li>
+    <li data-s="prep"><span class="tag prep">In preparation</span>
+      <h3>Multi-Pressure Based Coastal Environmental Vulnerability Assessment Using GIS Remote Approach</h3></li>
+    <li data-s="prep"><span class="tag prep">In preparation</span>
+      <h3>An Integrated Geospatial Assessment of Urban Heat Island Intensity and Green Adaptation Potential in Coastal Bangladesh</h3></li>
+  </ul>
+</div></section>
+
+<section id="conferences"><div class="wrap">
+  <h2>Conference papers.</h2>
+  <ol class="tl">
+    <li><div class="when">2026</div><div>
+      <h3>Quantifying Impacts of Transboundary Water Withdrawal: A Case Study of the Ganges Basin</h3>
+      <p class="org">3rd Coastal Water Convention (CWC 2026), Khulna, Bangladesh</p><p>Apu, S. M.</p></div></li>
+    <li><div class="when">2026</div><div>
+      <h3>Assessing Ecological Degradation under Urban Expansion in Coastal Bangladesh</h3>
+      <p class="org">3rd Coastal Water Convention (CWC 2026), Khulna, Bangladesh</p><p>Shahed, N. A., &amp; Apu, S. M.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Academic background.</h2>
+  <ol class="tl">
+    <li><div class="when">2025 – 2026</div><div><h3>M.Sc. (Thesis), Geography and Environment</h3><p class="org">Jagannath University, Dhaka. Result: 3.98 / 4.00</p></div></li>
+    <li><div class="when">2020 – 2024</div><div><h3>B.Sc., Geography and Environment</h3><p class="org">Jagannath University, Dhaka. Result: 3.66 / 4.00</p></div></li>
+    <li><div class="when">2018</div><div><h3>Higher Secondary Certificate, Science</h3><p class="org">Bangladesh Navy College, Dhaka. Result: 4.83 / 5.00</p></div></li>
+    <li><div class="when">2016</div><div><h3>Secondary School Certificate, Science</h3><p class="org">Monipur High School and College, Dhaka. Result: 5.00 / 5.00</p></div></li>
+  </ol>
+  <div class="cols" style="margin-top:2.5rem">
+    <div>
+      <h3>Fellowship and grants</h3>
+      <ul class="plain">
+        <li>National Science and Technology (NST) Fellowship, Ministry of Science and Technology (2025–2026)</li>
+        <li>Master’s (Thesis) Research Grant, Jagannath University (2025–2026)</li>
+      </ul>
+      <h3 style="margin-top:1.6rem">Leadership and teaching</h3>
+      <ul class="plain">
+        <li>President, Jagannath University Geospatial Club (2025–2026)</li>
+        <li>Teaching Assistant, CCSE (Jagannath University) and C3ER (BRAC University): co-facilitating the certificate course “Introduction to GIS and its Applications”</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Training and workshops</h3>
+      <ul class="plain">
+        <li>Python with Machine Learning, EDGE Project (Bangladesh Computer Council), Jagannath University, Sept 2024 – May 2025</li>
+        <li>Enhancing Climate Adaptation and Resilience through Earth Observation in the South Asian Region, 12–13 April 2025</li>
+        <li>Research Methodology for Arts and Social Sciences, Asiatic Society of Bangladesh, 8–9 August 2025</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <dl>
+    <dt>Email</dt><dd><a href="mailto:sakibmhmud5@gmail.com">sakibmhmud5@gmail.com</a></dd>
+    <dt>University email</dt><dd><a href="mailto:b180602027@geography.jnu.ac.bd">b180602027@geography.jnu.ac.bd</a></dd>
+    <dt>Phone</dt><dd><a href="tel:+8801733698232">+880 1733 698232</a></dd>
+    <dt>ORCID</dt><dd><a href="https://orcid.org/0009-0009-1475-4528" target="_blank" rel="noopener">0009-0009-1475-4528</a></dd>
+    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/sakib-mhamud-44385a444" target="_blank" rel="noopener">sakib-mhamud-44385a444</a></dd>
+    <dt>Location</dt><dd>Dhaka, Bangladesh</dd>
+  </dl>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Sakib Mhamud Apu. Hosted on GitHub Pages.</div></footer>
+
+<script>
+// Add your profile URLs here. Empty entries are not shown.
+var PROFILES = {
+  "Google Scholar": "",
+  "ORCID": "https://orcid.org/0009-0009-1475-4528",
+  "LinkedIn": "https://www.linkedin.com/in/sakib-mhamud-44385a444",
+  "GitHub": "",
+  "ResearchGate": "",
+  "Facebook": ""
+};
+var ul = document.getElementById("social");
+Object.keys(PROFILES).forEach(function(k){
+  if(!PROFILES[k]) return;
+  var li = document.createElement("li"), a = document.createElement("a");
+  a.href = PROFILES[k]; a.textContent = k; a.rel = "noopener"; a.target = "_blank";
+  li.appendChild(a); ul.appendChild(li);
+});
+if(!ul.children.length) ul.remove();
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+var btns = document.querySelectorAll(".filters button"), items = document.querySelectorAll(".pubs li");
+btns.forEach(function(b){
+  b.addEventListener("click", function(){
+    btns.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    items.forEach(function(li){
+      li.hidden = b.dataset.f !== "all" && li.dataset.s !== b.dataset.f;
+      if(!li.hidden){ li.classList.add("in"); li.classList.remove("pop"); void li.offsetWidth; li.classList.add("pop"); }
+    });
+  });
+});
+
+// Scroll reveal with iOS-style easing
+(function(){
+  var els = document.querySelectorAll("section>.wrap>h2,.facts li,.cols>div,.skill,.tl>li,.pubs li,.contact dl");
+  var reduce = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+  if(reduce || !("IntersectionObserver" in window)){ els.forEach(function(e){ e.classList.add("rv","in"); }); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      en.target.classList.add("in"); io.unobserve(en.target);
+    });
+  },{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+  els.forEach(function(e){
+    var i = Array.prototype.indexOf.call(e.parentNode.children, e);
+    e.classList.add("rv");
+    e.style.transitionDelay = Math.min(i,5)*70 + "ms";
+    e.addEventListener("transitionend", function(){ e.style.transitionDelay = ""; }, {once:true});
+    io.observe(e);
+  });
+})();
+</script>
+</body>
+</html>
