@@ -114,6 +114,12 @@ header.nav{background:rgba(255,255,255,.78);-webkit-backdrop-filter:saturate(180
   .hero .wrap>div:first-child>*,.photo,.pubs li.pop{animation:none}
   .btn,.links a,.filters button{transition:none}
 }
+
+.degrees{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;list-style:none;margin:0;padding:0 0 1.6rem}
+.degrees li{display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:.5rem;padding:1rem 1.2rem}
+.degrees .ic{flex:none;width:3rem;height:3rem;border-radius:.6rem;background:#E3EEFB;color:var(--blue);display:grid;place-items:center}
+.degrees b{display:block;color:var(--navy);font-size:1.02rem;line-height:1.35}
+.degrees li span:not(.ic),.degrees div span{font-size:.9rem;color:var(--muted)}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -156,7 +162,10 @@ header.nav{background:rgba(255,255,255,.78);-webkit-backdrop-filter:saturate(180
     <li><b>1</b><span>manuscript under review</span></li>
     <li><b>3</b><span>manuscripts in preparation</span></li>
     <li><b>2</b><span>conference papers, CWC 2026</span></li>
-    <li><b>3.98</b><span>M.Sc. result out of 4.00</span></li>
+  </ul>
+  <ul class="degrees" aria-label="Degrees">
+    <li><span class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/><path d="M22 9v6"/></svg></span><div><b>M.Sc. in Geography and Environment</b><span>Jagannath University (JnU)</span></div></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11.5V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.5"/><path d="M22 9v6"/></svg></span><div><b>B.Sc. in Geography and Environment</b><span>Jagannath University (JnU)</span></div></li>
   </ul>
   <ul class="links" id="social" aria-label="Profiles"></ul>
 </div></div>
@@ -372,7 +381,7 @@ btns.forEach(function(b){
 
 // Scroll reveal with iOS-style easing
 (function(){
-  var els = document.querySelectorAll("section>.wrap>h2,.facts li,.cols>div,.skill,.tl>li,.pubs li,.contact dl");
+  var els = document.querySelectorAll("section>.wrap>h2,.facts li,.degrees li,.cols>div,.skill,.tl>li,.pubs li,.contact dl");
   var reduce = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
   if(reduce || !("IntersectionObserver" in window)){ els.forEach(function(e){ e.classList.add("rv","in"); }); return; }
   var io = new IntersectionObserver(function(entries){
